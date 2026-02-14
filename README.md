@@ -1,0 +1,1 @@
+# kokoronoiori_app
